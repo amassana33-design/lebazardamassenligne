@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /panier/
-Sitemap: /lebazardamassenligne/sitemap.xml
+Disallow: /compte/
+Sitemap: https://amassana33-design.github.io/lebazardamassenligne/sitemap.xml
